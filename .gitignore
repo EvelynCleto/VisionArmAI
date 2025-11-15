@@ -1,0 +1,26 @@
+# Ambientes virtuais
+venv/
+yolo-env/
+env/
+
+# Modelos pesados
+*.pt
+*.pth
+*.onnx
+
+# Ultralytics cache
+runs/
+__pycache__/
+*.cache
+
+# Vídeos grandes
+*.mp4
+*.avi
+*.mov
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
+
+# Configs locals
+*.log
